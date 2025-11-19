@@ -129,7 +129,7 @@ celerybeat.pid
 
 # Environments
 .env
-.test.env
+.env.test
 .venv
 env/
 venv/
