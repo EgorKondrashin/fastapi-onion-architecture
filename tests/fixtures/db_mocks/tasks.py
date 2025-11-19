@@ -1,0 +1,40 @@
+from uuid import UUID
+
+TASKS = (
+    {
+        'id': UUID('cd30dd01-e737-4f26-b8df-4d65a81e9205'),
+        'title': 'Test 1',
+        'description': 'First test',
+        'status': 'done',
+        'author_id': UUID('3d3e784f-646a-4ad4-979c-dca5dcea2a28'),
+        'assignee_id': None,
+        'column_id': None,
+        'sprint_id': None,
+        'board_id': None,
+        'group_id': None,
+    },
+    {
+        'id': UUID('ab582687-bbe3-4117-9073-97c75a68b833'),
+        'title': 'Test 2',
+        'description': 'Second test',
+        'status': 'todo',
+        'author_id': UUID('d5621653-f72b-4124-98e6-79c5d9c2dc2b'),
+        'assignee_id': UUID('d5621653-f72b-4124-98e6-79c5d9c2dc2b'),
+        'column_id': UUID('4e99c7e5-becd-468c-bfcf-a78bf5b539bf'),
+        'sprint_id': UUID('ed6424b7-e1ca-43c4-8966-ccc31aea296e'),
+        'board_id': UUID('9aff97eb-8b16-47d8-8ddc-dcdadb286d61'),
+        'group_id': UUID('180f59d2-c2a8-405b-9caa-c5b89be05f11'),
+    },
+    {
+        'id': UUID('d2a0c6a2-f0c9-4fd4-907b-12fc23321d98'),
+        'title': 'Add tests for FastAPI app',
+        'description': 'Cover the key components of the FastAPI application with tests',
+        'status': 'in_progress',
+        'author_id': UUID('3d3e784f-646a-4ad4-979c-dca5dcea2a28'),
+        'assignee_id': UUID('bb929d29-a8ef-4a8e-b998-9998984d8fd6'),
+        'column_id': UUID('995fe4f5-5aa0-4edb-9bd2-351403307256'),
+        'sprint_id': UUID('d50233f6-0462-4275-a509-07a39f99e952'),
+        'board_id': UUID('b04e55bd-8431-4edd-8eb4-632099c0ea65'),
+        'group_id': UUID('0976f20d-31b3-4bea-92a2-35e750f66630'),
+    },
+)
